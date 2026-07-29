@@ -1,7 +1,15 @@
-venv/
-__pycache__/
-*.pyc
-.vscode/
+# Ignore secret environment variables
+.env
+*.local
 
-models/*.pth
-models/*.pt
+# Ignore heavy external dependencies
+node_modules/
+venv/
+
+# Ignore production build folders
+dist/
+build/
+
+# Ignore system junk files
+.DS_Store
+Thumbs.db
